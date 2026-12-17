@@ -9,6 +9,4 @@
 + ⚡ Fun fact: I am an achievment hunter
 
 #### Projects & Misc.
-- 🔭 I’m currently working on a profolio repository
-- 🌱 I’m currently learning C++
-- 🤔 I’m looking for help with C++ Vectors & Databases
+- 🔭 I’m working on revamping old Phaser projects and porting them to Unity
